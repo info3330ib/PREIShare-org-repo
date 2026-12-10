@@ -16,12 +16,13 @@ No app routes, no Supabase files, and no change to `.github/workflows/pr-ci.yml`
 
 ## Pull request record
 
-- Pull request URL: REPLACE_WITH_YOUR_PULL_REQUEST_URL
+- Pull request URL: https://github.com/info3330ib/PREIShare-org-repo/pull/1 (base `main` of the info3330ib fork, branch `docs/sample-planted-privacy`)
 - Status: open
 - Merged: no
 
 ## CI record
 
 - Workflow file: `.github/workflows/pr-ci.yml`
-- Result: REPLACE_WITH_passed_OR_failed_OR_did_not_start
-- Actions run URL: REPLACE_WITH_ACTIONS_RUN_URL_OR_checks_note
+- Result: passed. The job `quality` ran on the pull request and finished successfully in about 26 seconds. Its steps were: check out repository, set up Node.js, install dependencies, lint, typecheck, test, build.
+- Actions run URL: https://github.com/info3330ib/PREIShare-org-repo/actions/runs/48674330055
+- Other checks shown on the pull request: a Vercel preview deployment and a Vercel preview-comments check. Both are previews and not the Production site.
