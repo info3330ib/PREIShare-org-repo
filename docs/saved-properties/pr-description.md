@@ -4,12 +4,10 @@
 
 This document is a proposal to merge the branch `feature/saved-properties` into `main`.
 It is not a second copy of the PREIshare app, not a new repository, and not a new hosting project.
-No `docs/onboarding/pr-description.md` exists in this repo, so nothing was changed there. This feature's proposal text lives only in this file.
+This file does not replace or rewrite `docs/onboarding/pr-description.md`, the older Sprint 1 practice note. This feature's proposal text lives only in this file.
 
 Status: not opened yet. Not merged. Not verified on the Production URL.
 Opening the pull request is the next step. Merging waits until the existing checks are green and a human has reviewed.
-
-Update 2026-12-10: this proposal has since been opened and merged. That outcome is recorded in later notes, not in this file.
 
 ## User-visible change
 
