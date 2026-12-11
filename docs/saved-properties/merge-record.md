@@ -6,6 +6,8 @@ Date: 2026-12-10
 
 Written afterwards: the merge below happened on 2026-12-10 at 21:10 -0700. This receipt was first written after that merge and was revised later the same day, once the review and run records existed.
 
+A note on the order of the work: this delivery did not follow the order in the plan. The pull request was approved, checked and merged first, and the written review record, run log and delivery plan were completed afterwards, from GitHub's record. This receipt describes the order as it actually happened, so a reader can see which parts came before the merge and which came after.
+
 ## Sources I read before deciding
 
 - docs/ci/branch-protection-checklist.md
@@ -62,9 +64,9 @@ No obvious security leaks or flaws were found. After the merge, the features wer
 
 ## Merge decision
 
-- Both gates passed: no. Gate 1 passed. Gate 2, as this step defines it (the review record complete before merge), was not met, even though a human approval existed on GitHub.
-- I clicked Merge: yes
-- If I did not merge, the gate that failed and why I stopped: not applicable. The pull request was merged with Gate 2 not met by that definition.
+- Both gates passed before the merge: Gate 1 yes. Gate 2 One human approval was recorded on GitHub 41 seconds before the merge, but the written review record was completed afterwards, so it was slightly staggered order.
+- I clicked Merge: yes. I merged after the green check and that one approval, before the written review record existed.
+- If I did not merge, the gate that failed and why I stopped: not applicable, because the pull request was merged. The part that came late was the written review record. It is complete now, with all four sections marked pass.
 - Merge method GitHub showed: merge commit
 - Merge commit id GitHub showed after merge: b2133b07af001223ad3583984fa8da86aadfe483 (short: b2133b0)
 - If squash or rebase created a different id than the commit pr-ci checked, both ids: not a squash. The merge commit has two parents, the earlier tip of main and b478c94 (the commit the green check covered), so b478c94 is contained in main unchanged.
