@@ -118,8 +118,10 @@ Marked by: Isaac B (author), from his own checks and, for privacy, from the two-
 
 ### Product intent
 
-- Outcome: needs-info
-- This change is still the private Saved Properties shortlist, not a new product: not decided. The pages say "sponsor" while the task says "investor". "More like this" for the Eden Prairie house returned a lake cabin and a hunting lot, which was flagged as odd. I opened /saved in the browser.
+- Outcome: pass
+- This change is still the private Saved Properties shortlist, not a new product: yes. I compared it with docs/saved-properties/feature-brief.md, which describes a signed-in investor keeping a private shortlist, with More like this reusing the existing search. I opened /saved in the browser.
+- When this was decided: 2026-12-10, after the pull request had already been merged. The outcome was needs-info when this record was first written, and was changed to pass later that day on the author's judgment.
+- Follow-ups noted, not blockers: the pages say "sponsor" while the task says "investor", and "More like this" for the Eden Prairie house returned a lake cabin and a hunting lot, which looked loosely related.
 
 ## Scope (human)
 
@@ -131,6 +133,6 @@ Marked by: Isaac B (author), from his own checks and, for privacy, from the two-
 
 ## Gate result
 
-- Any section fail or needs-info: yes. Product intent is needs-info.
-- Ready for the later merge step: no. By this record's own rule, one needs-info blocks the merge. The pull request was in fact merged on 2026-12-10 at 21:10 -0700, before this record was written, so this record does not say the gate was passed.
+- Any section fail or needs-info: no. All four sections are pass.
+- Ready for the later merge step: yes by this record's own rule, now that pr-ci is green, every section is pass, and a second human is named on privacy. The last section was decided after the pull request had already been merged on 2026-12-10 at 21:10 -0700, so this record does not show the gate was passed before that merge.
 - Merge clicked in this step: no
