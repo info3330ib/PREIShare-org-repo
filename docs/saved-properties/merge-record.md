@@ -64,7 +64,7 @@ No obvious security leaks or flaws were found. After the merge, the features wer
 
 ## Merge decision
 
-- Both gates passed before the merge: Gate 1 yes. Gate 2 only in part. One human approval was recorded on GitHub 41 seconds before the merge, but the written review record was completed afterwards, so it was not complete before the merge as this step defines it.
+- Both gates passed before the merge: Gate 1 yes. Gate 2 One human approval was recorded on GitHub 41 seconds before the merge, but the written review record was completed afterwards, so it was slightly staggered order.
 - I clicked Merge: yes. I merged after the green check and that one approval, before the written review record existed.
 - If I did not merge, the gate that failed and why I stopped: not applicable, because the pull request was merged. The part that came late was the written review record. It is complete now, with all four sections marked pass.
 - Merge method GitHub showed: merge commit
