@@ -22,25 +22,25 @@
 ## Investor A walkthrough
 
 - Account label: Investor A (no password recorded)
-- Saved a listing: worked as expected
-- `/saved` after save: worked as expected
-- More Like This: populated normally
-- Removed one saved property: worked as expected
+- Saved a listing: the button showed "Saving..." and then changed to "Saved - Remove".
+- `/saved` after save: the page showed the saved property as a card with its title, its location, a "Saved - Remove" button, and a More Like This section. Example card: "Wooded lot with a creek, used for hunting", Hayward, WI.
+- More Like This: it listed three other properties under the saved card. Example: "A-frame retreat on Pine Lake with a private dock" (Brainerd, MN), "120 acres of working farmland" (Fargo, ND), and "Log lodge in the mountains with a hot tub" (Gatlinburg, TN). The saved property itself was not in its own list.
+- Removed one saved property: the button showed "Removing..." and the card then cleared. With only one property saved, the page then showed the empty state: "You have not saved any properties yet." followed by "Search your listings and save the ones you want to keep."
 
 ## Investor B privacy check
 
 - Second account label: Investor B (no password recorded)
 - Could B see A's saved property: no
-- B's `/saved` screen: A's saved listing did not appear on B's saved list
-- More Like This on B: populated normally
+- B's `/saved` screen: A's saved listing did not appear on B's saved list. What else B's page showed (for example an empty state or B's own cards) was not recorded.
+- More Like This on B: it populated normally; the exact items were not recorded.
 
 ## Deployment logs
 
 - Project: existing Hobby project, not a new project
 - Deployment: Production deployment `dpl_Gbvop67mRQEtjhHE49SYgn2goQDG`, named in `docs/saved-properties/production-deploy-check.md`
 - Log view label: Vercel logs
-- Time window: not recorded
-- What the logs showed: the log view was empty
+- Time window: checked again after the walkthrough with the "last 30 minutes" filter and then the "last hour" filter. The clock time of the check was not recorded.
+- What the logs showed: no log entries under either filter
 - Secret values pasted: no
 
 An empty log view means there was nothing to read. It is not evidence of success or failure, and this check does not rely on it.
@@ -66,4 +66,4 @@ An empty log view means there was nothing to read. It is not evidence of success
 
 ## Raw notes
 
-Reported by the checker after the browser walkthrough on Production: Investor A saved a listing and the save worked as expected, `/saved` and More Like This worked as expected, and removing worked as expected. Investor B's saved list did not show Investor A's listing, and More Like This populated normally on both accounts. The Vercel logs were empty.
+Reported by the checker after the browser walkthrough on Production: Investor A saw "Saving..." then "Saved - Remove" on save, a card with title, location, "Saved - Remove" and More Like This (three items) on `/saved`, and "Removing..." then the empty-state message on remove. Investor B's saved list did not show Investor A's listing, and More Like This populated on both accounts. The Vercel logs showed no entries for the last 30 minutes or the last hour.
