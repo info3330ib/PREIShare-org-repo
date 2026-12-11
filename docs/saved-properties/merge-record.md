@@ -39,11 +39,11 @@ Writing this file does not turn a rule on. A rule that did not save is not enfor
 
 ## Gate 2: human review
 
-- Was docs/saved-properties/human-review-record.md complete before merge: no. That record was written after the merge, and it marks product intent as needs-info.
+- Was docs/saved-properties/human-review-record.md complete before merge: no. That record was written after the merge. Its product intent outcome was needs-info when first written, and the author changed it to pass later on 2026-12-10, also after the merge. All four sections are pass in it now.
 - A human approval did exist on GitHub: one APPROVED review, submitted 2026-12-10 at 21:09 -0700, 41 seconds before the merge, from someone other than the author.
 - Human reviewer name, a person and not an AI tool: Andrew M., as reported by the author
 - Review date: 2026-12-10
-- Open blockers at merge time: not recorded at the time. Product intent was later marked needs-info in the human review record, on the question of whether the change matches the private shortlist intent. The pages say "sponsor" while the task says "investor", and More like this returned loosely related results.
+- Open blockers at merge time: not recorded at the time. Product intent was open when the review record was first written, on the question of whether the change matches the private shortlist intent. The author later decided it matches the feature brief and marked it pass, with two follow-ups that are not blockers: the pages say "sponsor" while the task says "investor", and More like this returned loosely related results.
 
 ## Human judgment checklist outcomes
 
@@ -56,7 +56,7 @@ At merge time the author reported all four sections as pass, and the evidence be
 | Sign-in | pass | pass |
 | Money | pass | pass |
 | Privacy | pass | pass |
-| Product intent | pass | needs-info |
+| Product intent | pass | pass (first written as needs-info, changed to pass later on 2026-12-10) |
 
 No obvious security leaks or flaws were found. After the merge, the features were reported working on Production as they did before the merge.
 
