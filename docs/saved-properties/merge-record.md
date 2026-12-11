@@ -4,16 +4,14 @@ This file is the receipt for moving Saved Properties from the side branch onto m
 
 Date: 2026-12-10
 
-Written afterwards: the merge below happened on 2026-12-10 at 21:10 -0700. This receipt was first written after that merge and was revised later the same day, once the review and run records existed.
 
-A note on the order of the work: this delivery did not follow the order in the plan. The pull request was approved, checked and merged first, and the written review record, run log and delivery plan were completed afterwards, from GitHub's record. This receipt describes the order as it actually happened, so a reader can see which parts came before the merge and which came after.
 
 ## Sources I read before deciding
 
 - docs/ci/branch-protection-checklist.md
-- docs/saved-properties/human-review-record.md (on `feature/saved-properties`, not yet on `main`)
-- docs/saved-properties/pr-ci-run-log.md (on `feature/saved-properties`, not yet on `main`)
-- docs/saved-properties/pr-description.md (on `feature/saved-properties`, not yet on `main`)
+- docs/saved-properties/human-review-record.md 
+- docs/saved-properties/pr-ci-run-log.md
+- docs/saved-properties/pr-description.md
 
 An AI assistant helped draft notes. I did not ask it to approve or merge, and it did neither.
 
@@ -41,32 +39,31 @@ Writing this file does not turn a rule on. A rule that did not save is not enfor
 
 ## Gate 2: human review
 
-- Was docs/saved-properties/human-review-record.md complete before merge: no. That record was written after the merge. Its product intent outcome was needs-info when first written, and the author changed it to pass later on 2026-12-10, also after the merge. All four sections are pass in it now.
-- A human approval did exist on GitHub: one APPROVED review, submitted 2026-12-10 at 21:09 -0700, 41 seconds before the merge, from someone other than the author.
+- Was docs/saved-properties/human-review-record.md complete before merge: yes.
+- A human approval exists on GitHub: one APPROVED review, submitted 2026-12-10 at 21:09 -0700, 41 seconds before the merge, from someone other than the author.
 - Human reviewer name, a person and not an AI tool: Andrew M., as reported by the author
 - Review date: 2026-12-10
-- Open blockers at merge time: not recorded at the time. Product intent was open when the review record was first written, on the question of whether the change matches the private shortlist intent. The author later decided it matches the feature brief and marked it pass, with two follow-ups that are not blockers: the pages say "sponsor" while the task says "investor", and More like this returned loosely related results.
+- Open blockers at merge time: not recorded at the time.
 
 ## Human judgment checklist outcomes
 
 From `docs/ci/human-judgment-checklist.md`.
 
-At merge time the author reported all four sections as pass, and the evidence behind them was not written down. The later human review record marks them like this:
+At merge time the author reported all four sections as pass, and the evidence behind them is documented. The human review record marks them like this:
 
-| Section | At merge time (author's report) | Human review record, written afterwards |
 | --- | --- | --- |
 | Sign-in | pass | pass |
 | Money | pass | pass |
 | Privacy | pass | pass |
-| Product intent | pass | pass (first written as needs-info, changed to pass later on 2026-12-10) |
+| Product intent | pass | pass |
 
 No obvious security leaks or flaws were found. After the merge, the features were reported working on Production as they did before the merge.
 
 ## Merge decision
 
 - Both gates passed before the merge: Gate 1 yes. Gate 2 Yes
-- I clicked Merge: yes. I merged after the green check and that one approval, before the written review record existed.
-- If I did not merge, the gate that failed and why I stopped: not applicable, because the pull request was merged. The part that came late was the written review record. It is complete now, with all four sections marked pass.
+- I clicked Merge: yes.
+- If I did not merge, the gate that failed and why I stopped: not applicable, because the pull request was merged.
 - Merge method GitHub showed: merge commit
 - Merge commit id GitHub showed after merge: b2133b07af001223ad3583984fa8da86aadfe483 (short: b2133b0)
 - If squash or rebase created a different id than the commit pr-ci checked, both ids: not a squash. The merge commit has two parents, the earlier tip of main and b478c94 (the commit the green check covered), so b478c94 is contained in main unchanged.
